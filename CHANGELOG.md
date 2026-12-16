@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16 — cu.xetid.apk.enzona-v20003.apk — SHA-256: `9125313c01eb522522c2a1e312c62ad09a81193bc5b427a36b34114c701a4c0c`
+
+- Renamed Related RE Repositories and linked Picta, Ticket and Viajando.
+
 ## 2026-11-14 — cu.xetid.apk.enzona-v20003.apk — SHA-256: `9125313c01eb522522c2a1e312c62ad09a81193bc5b427a36b34114c701a4c0c`
 
 - Initialized the ENZONA reverse-engineering repository structure (`app/assets/`, `app/res/`, `app/src/main/java/`, `src/`, `smali/`, `mappings/evidence/`, `scripts/tests/`, `docs/`, `.workspace/bin/`, `.workspace/archives/`) mirroring `transfermovil-src-reversed` prior to decompilation.
