@@ -48,10 +48,10 @@ See [metadata extraction](docs/target-metadata.md) to reproduce these values fro
 | Area | Status | Current state |
 | :--- | :--- | :--- |
 | APK identification and baseline setup | Complete for current APK | Target APK placed in `.workspace/bin/cu.xetid.apk.enzona-v20003.apk`; metadata, SHA-256, and repository structure verified. |
-| Static extraction (`src/`, `smali/`, `app/`) | Pending | Run `make decompile` to extract JADX Java, Apktool smali, decoded resources, assets, and manifest. |
-| Clean Java reconstruction | Not started | Directory layout and `mappings/classes.json` initialized; awaits static extraction. |
-| Protocol and feature analysis | Not started | Topic templates created in `docs/` for architecture, e-commerce/TPV, networking, storage, security, and domain model. |
-| Build and behavioral validation | Not started | Compiler audit (`scripts/compile-reconstruction.py`) and runtime validation docs prepared. |
+| Static extraction (`src/`, `smali/`, `app/`) | Complete for current APK | Decompiled with JADX `1.5.6` and Apktool `3.0.3`; local smali archived to `.workspace/archives/smali-1.11.0.20003.zip`. |
+| Clean Java reconstruction | Complete for Java wrapper | `MainActivity` (ECDSA `secp256r1` MethodChannel bridge) and `BuildConfig` reconstructed; the only other JADX file is generated `R.java`. Core logic is Flutter AOT Dart in `libapp.so`. |
+| Protocol and feature analysis | Partial | `api.enzona.net` / `identity.enzona.net` endpoints, ECDSA bridge, storage, and domain model documented from strings; Dart-level reconstruction of `libapp.so` not started. |
+| Build and behavioral validation | Pending | Compiler audit and isolated emulator runtime checks not yet run. |
 
 See the [task list](TODO.md) for specific remaining work. Paused sessions record a temporary checkpoint in `.workspace/handoff.md`. The bar above tracks completed checklist items; full reconstruction and Android behavior remain unverified.
 
@@ -122,17 +122,17 @@ For complete details, branching guidelines, and the APK upgrade procedure, see [
 
 *Generated files under `.workspace/` and the local `smali/` directory are excluded from Git, except for `.gitkeep` files, which keep the empty directory structure in clones. `handoff.md` is tracked so a paused session can be resumed. A fresh clone needs the matching APK to regenerate smali, or a separately obtained versioned smali ZIP.*
 
-Repository inventory for the current target (2026-11-14, pre-decompilation):
+Repository inventory for the current target (2026-12-17):
 
 | Item | Count | Location |
 | :--- | ---: | :--- |
-| Decompiled Java files | 0 | `src/` (pending `make decompile`) |
-| Clean Java reconstruction files | 0 | `app/src/main/java/` |
-| Local smali files | 0 | `smali/` (ignored by Git; pending `make decompile`) |
-| Extracted resource files | 0 | `app/res/` (pending `make decompile`) |
-| Extracted asset files | 0 | `app/assets/` (pending `make decompile`) |
+| Decompiled Java files | 3 | `src/` |
+| Clean Java reconstruction files | 2 | `app/src/main/java/` |
+| Local smali files | 6,573 | `smali/` (ignored by Git) |
+| Extracted resource files | 91 | `app/res/` |
+| Extracted asset files | 2 | `app/assets/` |
 | Topic documents | 12 | `docs/` |
-| Class mappings | 0 | `mappings/classes.json` |
+| Class mappings | 2 | `mappings/classes.json` |
 | Analysis scripts | 7 | `scripts/` |
 
 *These are file and mapping counts, not a measure of reconstruction completeness.*

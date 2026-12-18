@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-17 — cu.xetid.apk.enzona-v20003.apk — SHA-256: `9125313c01eb522522c2a1e312c62ad09a81193bc5b427a36b34114c701a4c0c`
+
+- Corrected stale `README.md` project-status table: extraction complete, Java wrapper reconstruction complete, protocol analysis partial (Flutter AOT `libapp.so` Dart reconstruction not started), build validation pending.
+- Regenerated the stale pre-decompilation repository inventory table in `README.md`.
+
 ## 2026-12-16 — cu.xetid.apk.enzona-v20003.apk — SHA-256: `9125313c01eb522522c2a1e312c62ad09a81193bc5b427a36b34114c701a4c0c`
 
 - Renamed Related RE Repositories and linked Picta, Ticket and Viajando.
