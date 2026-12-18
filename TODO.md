@@ -73,7 +73,7 @@
 
 ## Flutter AOT (`libapp.so`) Dart Reconstruction
 
-- [ ] Run Blutter / Dart AOT snapshot analysis on `lib/arm64-v8a/libapp.so` to recover class/method symbols and object pool
+- [x] Run Blutter / Dart AOT snapshot analysis on `lib/arm64-v8a/libapp.so` to recover class/method symbols and object pool
 - [ ] Reconstruct Dart API client, DTO models, and state management flows from `libapp.so` disassembly
 
 ## Dynamic Validation (When Emulator Available)

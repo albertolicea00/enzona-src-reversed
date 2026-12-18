@@ -2,6 +2,8 @@
 
 ## 2026-12-17 — cu.xetid.apk.enzona-v20003.apk — SHA-256: `9125313c01eb522522c2a1e312c62ad09a81193bc5b427a36b34114c701a4c0c`
 
+- Ran blutter on arm64 `libapp.so` (Dart 3.3.4, unobfuscated): 778 app libraries recovered; documented in `docs/flutter-aot.md` with object-pool endpoints.
+- Added `app/pubspec.yaml` listing Dart dependencies observed in the snapshot.
 - Corrected stale `README.md` project-status table: extraction complete, Java wrapper reconstruction complete, protocol analysis partial (Flutter AOT `libapp.so` Dart reconstruction not started), build validation pending.
 - Regenerated the stale pre-decompilation repository inventory table in `README.md`.
 

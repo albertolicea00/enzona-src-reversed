@@ -13,6 +13,7 @@
 - `docs/reconstruction-inventory.md`: reproducible source-to-clean review queue, duplicate candidates, mapping conflicts, and coverage limits.
 - `docs/unmapped-source-review.md`: per-class classification ledger for unlinked main-package sources; records application behavior, generated/library/support code, role, and evidence.
 - `docs/java-compilation.md`: reproducible dependency-backed Java compiler audit and limits of APK-derived classpaths.
+- `docs/flutter-aot.md`: blutter setup, Dart 3.3.4 snapshot info, app library layout, object-pool endpoints, and Dart reconstruction status.
 - `docs/runtime-validation.md`: local hybrid-APK build and isolated emulator observations, scope, and outstanding runtime checks.
 - `.workspace/handoff.md`: current pause/resume handoff; update it when stopping work and remove it when work resumes.
 - `mappings/classes.json`: obfuscated → clean class/field/enum name mappings with roles and confidence.
