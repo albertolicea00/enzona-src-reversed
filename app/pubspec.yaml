@@ -1,0 +1,59 @@
+# Reconstructed from libapp.so (blutter) — package list under blutter asm/.
+# Original package name: apkenzona (Dart 3.3.4, arm64 AOT snapshot ee1eb666c76a5cb7746faf39d0b97547).
+# Versions are not recoverable from the AOT snapshot; constraints are `any`.
+# Direct vs. transitive split is inferred: *_platform_interface, *_android and
+# pure helper packages (async, collection, path, petitparser, ...) are assumed transitive.
+name: apkenzona
+description: ENZONA (cu.xetid.apk.enzona) Flutter client — reverse-engineered source.
+publish_to: none
+version: 1.11.0+20003
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  animate_do: any
+  asn1lib: any
+  basic_utils: any
+  connectivity_plus: any
+  crypto: any
+  dartz: any
+  device_info_plus: any
+  dio: any
+  encrypt: any
+  equatable: any
+  flutter_downloader: any
+  flutter_inappwebview: any
+  flutter_local_notifications: any
+  flutter_native_contact_picker: any
+  flutter_rating_stars: any
+  flutter_secure_storage: any
+  font_awesome_flutter: any
+  get: any
+  google_fonts: any
+  http: any
+  image_cropper: any
+  image_gallery_saver: any
+  image_picker: any
+  intl: any
+  json_annotation: any
+  local_auth: any
+  media_store_plus: any
+  open_file: any
+  path_provider: any
+  permission_handler: any
+  pkce: any
+  pointycastle: any
+  qr_code_scanner: any
+  qr_flutter: any
+  scan: any
+  url_launcher: any
+  web_socket_channel: any
+  xml: any
+
+flutter:
+  uses-material-design: true
